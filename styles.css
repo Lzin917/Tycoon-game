@@ -1,0 +1,150 @@
+:root {
+  --bg: #070b18;
+  --panel: #131b32;
+  --panel-2: #1e2a47;
+  --text: #e8f1ff;
+  --accent: #58f2d6;
+  --danger: #ff6a88;
+  --warn: #ffc65c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background: radial-gradient(circle at top, #12203f 0%, var(--bg) 55%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+header,
+footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header h1 {
+  margin-bottom: 0.4rem;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.panel {
+  background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+  border: 1px solid rgba(88, 242, 214, 0.2);
+  border-radius: 14px;
+  padding: 0.9rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  gap: 0.55rem;
+}
+
+.stat-item {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 0.55rem;
+}
+
+.stat-item strong {
+  display: block;
+  color: var(--accent);
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+}
+
+.actions,
+#researchList,
+#districtsList,
+#eventsLog {
+  display: grid;
+  gap: 0.5rem;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #041122;
+  background: var(--accent);
+  transition: transform 0.12s ease, opacity 0.2s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+}
+
+.entry {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.5rem;
+  border-radius: 8px;
+}
+
+.entry h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+}
+
+.entry p {
+  margin: 0.2rem 0;
+  font-size: 0.84rem;
+  opacity: 0.95;
+}
+
+.bad {
+  color: var(--danger);
+}
+
+.warn {
+  color: var(--warn);
+}
+
+.good {
+  color: var(--accent);
+}
+
+footer {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(180px, 220px)) 1fr;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+small {
+  opacity: 0.7;
+  justify-self: end;
+}
+
+@media (max-width: 740px) {
+  footer {
+    grid-template-columns: 1fr;
+  }
+
+  small {
+    justify-self: start;
+  }
+}
