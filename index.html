@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Nexus Tycoon</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🌆 Neon Nexus Tycoon</h1>
+      <p>
+        Construa a cidade vertical mais avançada do planeta. Gerencie energia,
+        logística, população e tecnologia por centenas de ciclos de jogo.
+      </p>
+    </header>
+
+    <main>
+      <section class="panel stats">
+        <h2>Estado da Megacidade</h2>
+        <div class="grid" id="statsGrid"></div>
+      </section>
+
+      <section class="panel controls">
+        <h2>Ações Principais</h2>
+        <div class="actions" id="actions"></div>
+      </section>
+
+      <section class="panel research">
+        <h2>Pesquisa & Expansão</h2>
+        <div id="researchList"></div>
+      </section>
+
+      <section class="panel districts">
+        <h2>Distritos</h2>
+        <div id="districtsList"></div>
+      </section>
+
+      <section class="panel events">
+        <h2>Eventos & Missões</h2>
+        <div id="eventsLog"></div>
+      </section>
+    </main>
+
+    <footer>
+      <button id="saveBtn">Salvar progresso</button>
+      <button id="resetBtn">Reiniciar campanha</button>
+      <small>Autosave a cada 20 segundos • Modo campanha longa</small>
+    </footer>
+
+    <script src="game.js"></script>
+  </body>
+</html>
